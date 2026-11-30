@@ -3787,6 +3787,7 @@ dependencies = [
  "log",
  "materialcraft-engine",
  "materialcraft-render",
+ "materialcraft-ui-egui",
  "rfd",
  "serde",
  "serde_json",
